@@ -145,7 +145,6 @@ If it's pure data, it goes in the database. If it's media or freeform text, it's
 
 ### Architecture
 
-```
 <pre class="mermaid">
 flowchart LR
     subgraph Vault["Laptop + USB HDD"]
@@ -163,7 +162,6 @@ flowchart LR
     Vault <-->|Syncthing| Phone
     Vault --> Backups
 </pre>
-```
 
 - **Laptop** is the primary machine.
 - **Phone** mirrors the vault via Syncthing (LAN or Wi-Fi – no internet required for LAN sync).
