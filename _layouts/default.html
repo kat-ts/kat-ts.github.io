@@ -39,8 +39,34 @@
       </a>
     </p>
   </footer>
-
+ 
   <!-- Open all external links in a new tab -->
   <script>document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener noreferrer";})</script>
+
+  <!-- Render Mermaid diagrams -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'base',
+    themeVariables: {
+      primaryColor: '#3a1a1a',
+      primaryTextColor: '#f5e6c8',
+      primaryBorderColor: '#c9a84c',
+      clusterTextColor: '#f5e6c8',
+      clusterBorder: '#c9a84c',
+      lineColor: '#8a7a5a',
+      secondaryColor: '#2a1010',
+      tertiaryColor: '#1a0808',
+      fontSize: '14px',
+      fontFamily: 'Segoe UI, sans-serif'
+    },
+    flowchart: {
+      nodeSpacing: 20,
+      rankSpacing: 30
+    }
+  });
+  </script>
 </body>
 </html>
+ 
