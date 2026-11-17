@@ -7,7 +7,7 @@ layout: default
 
 {% assign tags = "app,concert,photoshoot,recording,apparel,blog" | split: "," %}
 {% for tag in tags %}
-  {% assign tagged = site.entries | where_exp: "entry", "entry.tags contains tag and entry.section == 'personal'" %}
+  {% assign tagged = site.entries | where: "web-tags", tag | where: "web-section", "personal" %}
   {% if tagged.size > 0 %}
   <h2>{{ tag | capitalize }}</h2>
   {% for entry in tagged %}

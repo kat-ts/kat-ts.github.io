@@ -18,7 +18,7 @@ layout: default
 
 {% assign tags = "event,achievement" | split: "," %}
 {% for tag in tags %}
-  {% assign tagged = site.entries | where_exp: "entry", "entry.tags contains tag and entry.section == 'professional'" %}
+  {% assign tagged = site.entries | where: "web-tags", tag | where: "web-section", "professional" %}
   {% if tagged.size > 0 %}
 <h2>{{ tag | capitalize }}</h2>
 {% for entry in tagged %}
