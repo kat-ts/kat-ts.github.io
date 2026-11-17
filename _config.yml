@@ -26,12 +26,8 @@ url: "https://kat-ts.github.io" # the base hostname & protocol for your site, e.
 github_username: kat-ts
 
 collections:
-  projects:
+  entries:
     output: true
-    permalink: /projects/:title/
-  system:
-    output: true
-    permalink: /system/:title/
 
 defaults:
   - scope:
@@ -39,9 +35,9 @@ defaults:
     values:
       layout: "default"
   - scope:
-      collection: "projects"
+      collection: "entries"
     values:
-      layout: "project"
+      layout: "entry"
 
 # Build settings
 # theme: minima

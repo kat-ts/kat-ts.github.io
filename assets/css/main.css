@@ -42,6 +42,7 @@ body img {
 }
  
 nav {
+  color: var(--muted);
   display: flex;
   justify-content: center;
   gap: 1.5rem;
@@ -71,9 +72,29 @@ h1, h2 {
  
 h1 { font-size: 1.4rem; }
 h2 { font-size: 1.1rem; }
- 
+
+/* Paragraphs */
+p {
+  text-align: justify;
+}
+
 /* Links */
 a { color: var(--accent); }
+
+.prof-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 1.5rem;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.prof-links a:hover {
+  color: var(--accent);
+}
  
 /* Cards / rows (projects, system items, etc.) */
 .card {
@@ -179,4 +200,8 @@ footer a {
  
 footer a:hover {
   color: var(--accent);
+}
+
+footer p {
+  text-align: center;
 }
