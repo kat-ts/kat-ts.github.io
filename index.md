@@ -1,9 +1,10 @@
 ---
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: default
 title: Home
+layout: default
+quote: Would you like the rest of the story?
 ---
-> 𝒲ℴ𝓊𝓁𝒹 𝓎ℴ𝓊 𝓁𝒾𝓀ℯ 𝓉𝒽ℯ 𝓇ℯ𝓈𝓉 ℴ𝒻 𝓉𝒽ℯ 𝓈𝓉ℴ𝓇𝓎?
+{% include divider.html %}
 
-A place for projects and, occasionally, thoughts.
+A place for personal projects and, occasionally, thoughts.
+
+{% include divider.html %}

@@ -1,0 +1,11 @@
+{
+  "languages": {
+    "HTML": {
+      "formatter": {
+        "language_server": {
+          "name": "html"
+        }
+      }
+    }
+  }
+}

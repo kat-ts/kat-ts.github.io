@@ -2,8 +2,9 @@
 title: Personal
 permalink: /personal/
 layout: default
+quote: You need to believe in things that aren't true. How else can they become?
 ---
-> 𝒴ℴ𝓊 𝓃ℯℯ𝒹 𝓉ℴ 𝒷ℯ𝓁𝒾ℯ𝓋ℯ 𝒾𝓃 𝓉𝒽𝒾𝓃ℊ𝓈 𝓉𝒽𝒶𝓉 𝒶𝓇ℯ𝓃'𝓉 𝓉𝓇𝓊ℯ. ℋℴ𝓌 ℯ𝓁𝓈ℯ 𝒸𝒶𝓃 𝓉𝒽ℯ𝓎 𝒷ℯ𝒸ℴ𝓂ℯ?
+{% include divider.html %}
 
 {% assign tags = "app,concert,photoshoot,recording,apparel,blog" | split: "," %}
 {% for tag in tags %}
@@ -11,13 +12,13 @@ layout: default
   {% if tagged.size > 0 %}
   <h2>{{ tag | capitalize }}</h2>
   {% for entry in tagged %}
-<div class="card">
-  <div>
+  <div class="card">
     <div class="title"><a href="{{ entry.url }}">{{ entry.title }}</a></div>
     {% if entry.description %}<div class="desc">{{ entry.description }}</div>{% endif %}
+    <div class="date">{{ entry.date | date: "%d %b %Y" }}</div>
   </div>
-  <div class="date">{{ entry.date | date: "%d %b %Y" }}</div>
-</div>
   {% endfor %}
   {% endif %}
 {% endfor %}
+
+{% include divider.html %}

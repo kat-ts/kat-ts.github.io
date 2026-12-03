@@ -6,4 +6,3 @@ _site/
 .stignore
 assets/images/drafts
 Gemfile.lock
-_entries/

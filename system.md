@@ -2,8 +2,9 @@
 title: System
 permalink: /system/
 layout: default
+quote: Systems tend to expand to fill the known universe.
 ---
-> 𝒮𝓎𝓈𝓉ℯ𝓂𝓈 𝓉ℯ𝓃𝒹 𝓉ℴ ℯ𝓍𝓅𝒶𝓃𝒹 𝓉ℴ 𝒻𝒾𝓁𝓁 𝓉𝒽ℯ 𝓀𝓃ℴ𝓌𝓃 𝓊𝓃𝒾𝓋ℯ𝓇𝓈ℯ.
+{% include divider.html %}
 
 How I run things. This is a living document – it gets updated when something changes. It's not a system to adopt wholesale. It's a framework: a set of building blocks and the rules for combining them. If you find it useful, take the principles and build your own implementation. If you just want to know what I use, skip to [Implementation](#implementation).
 
@@ -34,9 +35,9 @@ Strip complexity down to the simplest practical building blocks, then build a un
 > 
 > "Oh, I'm sure there are worse crimes—"
 > 
-> "But they **starts** with thinking about people as things..."
+> "But they *starts* with thinking about people as things..."
 > 
-> – Granny Weatherwax, *Carpe Jugulum*
+> – *Granny Weatherwax, Carpe Jugulum*
 
 ## Core model
 
@@ -242,6 +243,6 @@ The section doesn't cover everything I want to mention and will be updated as th
 - *Systemantics* by John Gall – the author after my own heart.
 - Many a conversation with dear friends of mine.
 
----
+{% include divider.html %}
 
 *Consolidated by Brave AI from personal working notes. Ideas and structure are mine; wording and formatting are a collaboration. The notes were written and rewritten over several months; this is the first version written for an audience rather than for myself.*

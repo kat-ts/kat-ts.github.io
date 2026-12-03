@@ -3,6 +3,6 @@ layout: default
 ---
 <h1>{{ entry.title }}</h1>
 {% if entry.tags %}
-  {% for tag in entry.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+    {% for tag in entry.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
 {% endif %}
 {{ content }}

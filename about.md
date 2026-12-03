@@ -2,8 +2,9 @@
 layout: default
 title: About
 permalink: /about/
+quote: We are all stories, in the end. Just make it a good one.
 ---
-> 𝒲ℯ 𝒶𝓇ℯ 𝒶𝓁𝓁 𝓈𝓉ℴ𝓇𝒾ℯ𝓈, 𝒾𝓃 𝓉𝒽ℯ ℯ𝓃𝒹. 𝒥𝓊𝓈𝓉 𝓂𝒶𝓀ℯ 𝒾𝓉 𝒶 ℊℴℴ𝒹 ℴ𝓃ℯ.
+{% include divider.html %}
 
 I find it slightly easier – and much more enjoyable – to come up with [a half-baked philosophical concept](/system/) rather than to write a few paragraphs about myself.
 
@@ -20,3 +21,5 @@ Enjoy silence as much as a deep conversation and a good piece of music.
 Consider German one of the most beautiful-sounding languages in the world.
 
 Severely annoyed by m-dashes.
+
+{% include divider.html %}

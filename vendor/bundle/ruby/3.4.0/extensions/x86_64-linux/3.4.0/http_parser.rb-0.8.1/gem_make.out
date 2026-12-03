@@ -1,0 +1,19 @@
+current directory: /home/i_m_foreman/Data/Katherine Tsypkaikina/1. ⚪ Katherine Tsypkaikina/⚪️ 🎞 🎧 🎨 📄 🖥 Gallery/🟠 🖥 Applications/2026-10-24 – Website/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+/usr/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/i_m_foreman/Data/Katherine Tsypkaikina/1. ⚪ Katherine Tsypkaikina/⚪️ 🎞 🎧 🎨 📄 🖥 Gallery/🟠 🖥 Applications/2026-10-24 – Website/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261203-47694-971ubi sitelibdir\=./.gem.20261203-47694-971ubi clean
+
+current directory: /home/i_m_foreman/Data/Katherine Tsypkaikina/1. ⚪ Katherine Tsypkaikina/⚪️ 🎞 🎧 🎨 📄 🖥 Gallery/🟠 🖥 Applications/2026-10-24 – Website/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261203-47694-971ubi sitelibdir\=./.gem.20261203-47694-971ubi
+compiling ruby_http_parser.c
+compiling ryah_http_parser.c
+linking shared-object ruby_http_parser.so
+
+current directory: /home/i_m_foreman/Data/Katherine Tsypkaikina/1. ⚪ Katherine Tsypkaikina/⚪️ 🎞 🎧 🎨 📄 🖥 Gallery/🟠 🖥 Applications/2026-10-24 – Website/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261203-47694-971ubi sitelibdir\=./.gem.20261203-47694-971ubi install
+/usr/bin/install -c -m 0755 ruby_http_parser.so ./.gem.20261203-47694-971ubi
+
+current directory: /home/i_m_foreman/Data/Katherine Tsypkaikina/1. ⚪ Katherine Tsypkaikina/⚪️ 🎞 🎧 🎨 📄 🖥 Gallery/🟠 🖥 Applications/2026-10-24 – Website/vendor/bundle/ruby/3.4.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261203-47694-971ubi sitelibdir\=./.gem.20261203-47694-971ubi clean
