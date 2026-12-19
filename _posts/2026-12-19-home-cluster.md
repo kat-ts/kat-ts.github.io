@@ -55,7 +55,7 @@ Used as the main terminal (ssh, PC HDD mount via NFS, RustDesk for remote deskto
 
 A `pcoff` bash script to remotely switch off the server for the night and refresh backup. No point in having it on while I'm sleeping.
 
-Fulfilled a long-time dream, installed Linux on a MacBook. Got 90 GB storage immediately freed up. Finally feel like memory is more than just a figment of my imagination.
+Fulfilled a long-time dream, installed Linux on a MacBook. Got 90 GB storage immediately freed up. And finally feel like memory is more than just a figment of my imagination.
 
 The vault with all personal files was already on an external drive, so migration was a breeze.
 
