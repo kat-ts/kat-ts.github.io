@@ -1,7 +1,7 @@
 ---
-layout: default
 title: About
 permalink: /about/
+layout: default
 quote: We are all stories, in the end. Just make it a good one.
 ---
 {% include divider.html %}

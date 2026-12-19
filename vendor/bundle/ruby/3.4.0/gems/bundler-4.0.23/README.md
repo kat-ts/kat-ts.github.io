@@ -35,7 +35,7 @@ Still stuck? Try [filing an issue](https://github.com/ruby/rubygems/issues/new?l
 
 ## Other questions
 
-To see what has changed in recent versions of Bundler, see the [CHANGELOG](CHANGELOG.md).
+To see what has changed in recent versions of Bundler, see the [CHANGELOG](1.%20⚪%20Katherine%20Tsypkaikina/⚪️%20🎞%20🎧%20🎨%20📄%20🖥%20Gallery/🟠%20🖥%20Applications/2026-10-24%20–%20Website/vendor/bundle/ruby/3.4.0/gems/bundler-4.0.23/CHANGELOG.md).
 
 To get in touch with the Bundler core team and other Bundler users, please join [the Bundler slack](https://join.slack.com/t/bundler/shared_invite/zt-1rrsuuv3m-OmXKWQf8K6iSla4~F1DBjQ).
 

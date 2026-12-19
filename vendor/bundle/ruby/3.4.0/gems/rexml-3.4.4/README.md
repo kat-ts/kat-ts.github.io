@@ -54,4 +54,4 @@ Bug reports and pull requests are welcome on GitHub at https://github.com/ruby/r
 
 ## License
 
-The gem is available as open source under the terms of the [BSD-2-Clause](LICENSE.txt).
+The gem is available as open source under the terms of the [BSD-2-Clause](1.%20⚪%20Katherine%20Tsypkaikina/⚪️%20🎞%20🎧%20🎨%20📄%20🖥%20Gallery/🟠%20🖥%20Applications/2026-10-24%20–%20Website/vendor/bundle/ruby/3.4.0/gems/rexml-3.4.4/LICENSE.txt).

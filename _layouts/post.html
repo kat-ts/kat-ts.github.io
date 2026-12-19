@@ -1,0 +1,41 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="entry-header">
+    <div class="entry-header-left">
+      <a href="/blog/">&larr; Blog</a>
+    </div>
+    <h1 class="entry-header-title">{{ page.title }}</h1>
+    <div class="entry-header-right">
+      <span class="entry-date">{{ page.date | date: "%d %b %Y" }}</span>
+    </div>
+  </header>
+
+  {% include divider.html %}
+
+  {% if page.image %}
+    <figure class="post-figure">
+      <img src="{{ page.image }}" alt="{{ page.title }}">
+    </figure>
+  {% endif %}
+
+  {{ content }}
+</article>
+
+{% if page.previous.url or page.next.url %}
+<nav class="post-nav" aria-label="Post navigation">
+  <div class="post-nav-prev">
+    {% if page.previous.url %}
+      <a href="{{ page.previous.url }}">&larr; {{ page.previous.title }}</a>
+    {% endif %}
+  </div>
+  <div class="post-nav-next">
+    {% if page.next.url %}
+      <a href="{{ page.next.url }}">{{ page.next.title }} &rarr;</a>
+    {% endif %}
+  </div>
+</nav>
+{% endif %}
+
+{% include divider.html %}

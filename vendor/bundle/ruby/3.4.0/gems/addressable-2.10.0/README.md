@@ -118,7 +118,7 @@ Ruby 2.6 and earlier).
 ### Untrusted input on Ruby 3.3, JRuby and TruffleRuby
 
 Security reports for issues that only affect Ruby 3.3, JRuby or
-TruffleRuby aren't accepted (see [SECURITY.md](SECURITY.md)). If you run
+TruffleRuby aren't accepted (see [SECURITY.md](1.%20⚪%20Katherine%20Tsypkaikina/⚪%20🎞%20🎧%20🎨%20📄%20🖥%20Gallery/🟠%202026-10-24%20–%20꧁-XXX-SW%20–%20Website%20◇/GitHub/vendor/bundle/ruby/3.4.0/gems/public_suffix-7.0.5/SECURITY.md)). If you run
 Addressable on one of them and pass it untrusted input, limit how long it
 can spend on that input.
 

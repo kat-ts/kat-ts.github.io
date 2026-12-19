@@ -1,4 +1,6 @@
-/* Palette */
+/* ==========================================================================
+   1. Palette & Fonts
+   ========================================================================== */
 :root {
     --bg: #1a0808;
     --text: #f3e2be;
@@ -9,24 +11,81 @@
     --track: #3a1a1a;
 }
 
-/* Design elements */
-.divider {
-    display: flex;
-    justify-content: center;
-    margin: 2.5rem 0;
-    color: var(--accent);
+@font-face {
+    font-family: "Noto Serif";
+    src: url("/assets/fonts/NotoSerif-VariableFont_wdth,wght.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: block;
 }
 
-.divider svg {
-    width: 240px;
-    height: 16px;
+@font-face {
+    font-family: "Allura";
+    src: url("/assets/fonts/Allura-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
 }
 
+/* ==========================================================================
+   2. Base & Scrollbars
+   ========================================================================== */
 * {
     box-sizing: border-box;
 }
 
-/* Header */
+html {
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) var(--bg);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+body {
+    font-family: "Noto Serif", Georgia, serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 1rem;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.029;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+body img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================================================
+   3. Header & Navigation
+   ========================================================================== */
 header {
     position: sticky;
     top: 0;
@@ -35,55 +94,6 @@ header {
     z-index: 100;
 }
 
-/* Body */
-body {
-    font-family: "Noto Serif", Georgia, serif;
-    font-size: 1rem;
-    background: var(--bg);
-    color: var(--text);
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 24px 1rem;
-    line-height: 1.6;
-}
-
-body::before {
-  content: '';
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 9999;
-  opacity: 0.029;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
-body img {
-    max-width: 100%;
-    height: auto;
-}
-
-/* Fonts */
-@font-face {
-    font-family: "Noto Serif";
-    src: url("/assets/fonts/NotoSerif-VariableFont_wdth,wght.woff2")
-        format("woff2");
-    font-weight: 100 900;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "Allura";
-    src: url("/assets/fonts/Allura-Regular.woff2") format("woff2");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
-}
-
-/* Nav */
 .site-title {
     display: block;
     text-align: center;
@@ -97,26 +107,25 @@ body img {
 }
 
 .site-title:hover,
-.site-title:active  {
+.site-title:active {
     color: var(--text);
 }
 
 nav {
-    color: var(--muted);
     display: flex;
     justify-content: center;
     gap: 1.5rem;
-    padding-bottom: 0rem;
     margin-bottom: 1rem;
+    color: var(--muted);
 }
 
 nav a {
     font-variant: small-caps;
     letter-spacing: 0.04em;
-    color: var(--muted);
-    text-decoration: none;
     font-size: 0.96rem;
     font-weight: 600;
+    color: var(--muted);
+    text-decoration: none;
     transition: color 0.2s;
 }
 
@@ -125,17 +134,9 @@ nav a[aria-current] {
     color: var(--accent);
 }
 
-/* First letter */
-main p:first-of-type::first-letter {
-    font-family: "Allura", cursive;
-    font-size: 3.4em;
-    float: left;
-    line-height: 0.8;
-    padding-right: 0.16em;
-    color: var(--accent);
-}
-
-/* Headings */
+/* ==========================================================================
+   4. Typography, Links & Lists
+   ========================================================================== */
 h1 {
     font-size: 1.4rem;
     font-weight: 600;
@@ -145,25 +146,32 @@ h1 {
 h2 {
     font-size: 1.1rem;
     font-weight: 600;
-    color: var(--accent);
     font-variant: small-caps;
     letter-spacing: 0.02em;
+    color: var(--accent);
 }
 
 h3 {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--text);
-  letter-spacing: 0.02em;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--text);
 }
 
-/* Paragraphs */
 p {
     text-align: justify;
-    text-shadow: 0 1px 1px rgba(0,0,0,0.10);
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.10);
 }
 
-/* Links */
+main p:first-of-type::first-letter {
+    font-family: "Allura", cursive;
+    font-size: 3.4em;
+    float: left;
+    line-height: 0.8;
+    padding-right: 0.16em;
+    color: var(--accent);
+}
+
 a {
     color: var(--accent);
     text-decoration: none;
@@ -171,54 +179,162 @@ a {
 }
 
 a:hover {
-  color: var(--text);
+    color: var(--text);
 }
 
-.prof-links {
-  display: flex;
-  justify-content: center;
-}
-
-.prof-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin-right: 1.5rem;
-    text-decoration: none;
+blockquote {
+    font-family: "Noto Serif", Georgia, serif;
+    font-style: normal;
+    text-align: left;
     color: var(--muted);
-    font-size: 0.9rem;
-    font-weight: 600;
-    transition: color 0.2s;
+    border-left: 2px solid var(--accent);
+    margin: 0 0 1.5rem;
+    padding: 0.5rem 0 0.5rem 1.2rem;
 }
 
-.prof-links a:hover {
-    color: var(--accent);
-}
-
-/* Lists */
 ul {
-  list-style: none;
-  padding-left: 0;
+    list-style: none;
+    padding-left: 0;
 }
 
 ul li {
-  padding: 0.25rem 0;
+    padding: 0.25rem 0;
 }
 
 ul li::before {
-  content: '❧';
-  color: var(--accent);
-  margin-right: 0.5em;
+    content: '❧';
+    color: var(--accent);
+    margin-right: 0.5em;
 }
 
-/* Audio */
-audio {
-  width: 100%;
-  margin: 0.5rem 0;
-  accent-color: var(--accent);
+/* ==========================================================================
+   5. Filigree Frame & Vertical Rhythm
+   ========================================================================== */
+.site-frame {
+    position: relative;
+    border: 1px solid var(--border-strong);
+    box-shadow:
+        inset 0 0 0 4px var(--bg),
+        inset 0 0 0 5px var(--border);
+    padding: 1.75rem 2rem;
+    margin: 1.5rem 0;
 }
 
-/* Cards */
+.site-frame > :first-child {
+    margin-top: 0;
+}
+
+.site-frame > :last-child,
+.site-frame > article:last-child > :last-child {
+    margin-bottom: 0;
+}
+
+.fc {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    background-color: var(--bg);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 32 32' fill='none' stroke='%23c9a84c' stroke-opacity='0.55' stroke-linecap='round'%3E%3Cpath stroke-width='1' d='M 31.5,0.5 H 12 C 5,0.5 2,4.5 2,9.5 C 2,13.5 5,15.5 8,14.5 C 10,13.5 10,10.5 8,9.5 C 7,8.5 5,9.5 6,11.5'/%3E%3Cpath stroke-width='1' d='M 0.5,31.5 V 12 C 0.5,5 4.5,2 9.5,2 C 13.5,2 15.5,5 14.5,8 C 13.5,10 10.5,10 9.5,8 C 8.5,7 9.5,5 11.5,6'/%3E%3Ccircle cx='3.8' cy='3.8' r='1.2' fill='%23c9a84c' fill-opacity='0.65' stroke='none'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.90;
+}
+
+.fc-tl { top: -1px; left: -1px; }
+.fc-tr { top: -1px; right: -1px; transform: scaleX(-1); }
+.fc-bl { bottom: -1px; left: -1px; transform: scaleY(-1); }
+.fc-br { bottom: -1px; right: -1px; transform: scale(-1, -1); }
+
+.page-quote {
+    font-family: "Allura", cursive;
+    font-size: 1.6rem;
+    line-height: 1.35;
+    text-align: center;
+    color: var(--border-strong);
+    border-left: none;
+    padding: 0;
+    margin: 0;
+}
+
+.divider {
+    display: flex;
+    justify-content: center;
+    margin: 1.75rem 0;
+    color: var(--accent);
+}
+
+.divider svg {
+    width: 240px;
+    height: 16px;
+}
+
+.site-frame p {
+    margin: 1rem 0;
+}
+
+.site-frame .divider + p,
+.site-frame .divider + article > p:first-of-type {
+    margin-top: 0;
+}
+
+.site-frame p:has(+ .divider) {
+    margin-bottom: 0;
+}
+
+.panel {
+    border: 1px solid var(--border);
+    padding: 20px;
+    margin-bottom: 2rem;
+}
+
+/* ==========================================================================
+   6. Entries, Posts & Ledger Cards
+   ========================================================================== */
+.entry-header {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.entry-header-left {
+    justify-self: start;
+    font-size: 0.85rem;
+    font-variant: small-caps;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.entry-header-left a {
+    color: var(--muted);
+}
+
+.entry-header-left a:hover {
+    color: var(--accent);
+}
+
+.entry-header-title {
+    justify-self: center;
+    text-align: center;
+    margin: 0;
+}
+
+.entry-header-right {
+    justify-self: end;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 0.8rem;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
 .card {
     display: flex;
     align-items: baseline;
@@ -239,20 +355,10 @@ audio {
     font-weight: 600;
 }
 
-.card .title a {
-    color: var(--accent);
-    text-decoration: none;
-    transition: color 0.2s;
-}
-
-.card .title a:hover {
-    color: var(--text);
-}
-
 .card .desc {
+    flex: 1;
     font-size: 0.8rem;
     color: var(--muted);
-    flex: 1;
 }
 
 .card .date {
@@ -262,7 +368,6 @@ audio {
     white-space: nowrap;
 }
 
-/* Tag pills */
 .tag {
     display: inline-block;
     font-size: 0.7rem;
@@ -273,72 +378,64 @@ audio {
     margin-right: 6px;
 }
 
-/* Frame */
-.panel {
-    border: 1px solid var(--border);
-    padding: 20px;
-    margin-bottom: 2rem;
+.post-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
 }
 
-.site-frame {
-  position: relative;
-  border: 1px solid var(--border-strong);
-  /* Inner hairline border sits inside the box so outer width matches header/footer */
-  box-shadow:
-    inset 0 0 0 4px var(--bg),
-    inset 0 0 0 5px var(--border);
-  padding: 2rem 2rem;
-  margin: 1.5rem 0; /* 0 horizontal margin locks width to header & footer */
-}
-
-@media (max-width: 600px) {  /* mobile phone width tweak */
-  .site-frame {
-    padding: 1.75rem 1.25rem;
-  }
-}
-
-.fc {
-  position: absolute;
-  width: 32px;
-  height: 32px;
-  background-color: var(--bg);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 32 32' fill='none' stroke='%23c9a84c' stroke-opacity='0.55' stroke-linecap='round'%3E%3Cpath stroke-width='1' d='M 31.5,0.5 H 12 C 5,0.5 2,4.5 2,9.5 C 2,13.5 5,15.5 8,14.5 C 10,13.5 10,10.5 8,9.5 C 7,8.5 5,9.5 6,11.5'/%3E%3Cpath stroke-width='1' d='M 0.5,31.5 V 12 C 0.5,5 4.5,2 9.5,2 C 13.5,2 15.5,5 14.5,8 C 13.5,10 10.5,10 9.5,8 C 8.5,7 9.5,5 11.5,6'/%3E%3Ccircle cx='3.8' cy='3.8' r='1.2' fill='%23c9a84c' fill-opacity='0.65' stroke='none'/%3E%3C/svg%3E");
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-  z-index: 2;
-  pointer-events: none;
-  opacity: 0.90;
-}
-
-.fc-tl { top: -1px; left: -1px; }
-.fc-tr { top: -1px; right: -1px; transform: scaleX(-1); }
-.fc-bl { bottom: -1px; left: -1px; transform: scaleY(-1); }
-.fc-br { bottom: -1px; right: -1px; transform: scale(-1, -1); }
-
-/* Quotes */
-.page-quote {
-    font-family: "Allura", cursive;
-    font-size: 1.6rem;
-    line-height: 1.4;
-    border-left: none;
-    padding: 0;
-    margin: 0 0 1.5rem;
-    text-align: center;
-    color: var(--border-strong);
-}
-
-blockquote {
-    font-family: "Noto Serif", Georgia, serif;
-    font-style: normal;
-    border-left: 2px solid var(--accent);
-    margin: 0 0 1.5rem;
-    padding: 0.5rem 0 0.5rem 1.2rem;
+.post-nav-prev {
     text-align: left;
-    color: var(--muted);
 }
 
-/* Mermaid diagrams */
+.post-nav-next {
+    text-align: right;
+    margin-left: auto;
+}
+
+/* ==========================================================================
+   7. Media, Embeds & Section Utilities
+   ========================================================================== */
+.post-figure {
+    margin: 1.5rem 0;
+    border: 1px solid var(--border);
+    padding: 6px;
+}
+
+.post img {
+    display: block;
+    margin: 1.5rem auto;
+    border: 1px solid var(--border);
+    padding: 4px;
+}
+
+.video-wrap {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    margin: 1.5rem 0;
+    border: 1px solid var(--border);
+}
+
+.video-wrap iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+audio {
+    width: 100%;
+    margin: 0.5rem 0;
+    accent-color: var(--accent);
+}
+
 .mermaid {
     display: flex;
     justify-content: center;
@@ -349,35 +446,32 @@ blockquote {
     height: auto !important;
 }
 
-/* Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
+.prof-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
 }
 
-::-webkit-scrollbar-track {
-  background: var(--bg);
+.prof-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    transition: color 0.2s;
 }
 
-::-webkit-scrollbar-thumb {
-  background: var(--border-strong);
-  border-radius: 4px;
+.prof-links a:hover {
+    color: var(--text);
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: var(--accent);
-}
-
-/* Firefox */
-html {
-  scrollbar-width: thin;
-  scrollbar-color: var(--border-strong) var(--bg);
-}
-
-/* Footer */
+/* ==========================================================================
+   8. Footer
+   ========================================================================== */
 footer {
     margin-top: 1.5rem;
     padding-top: 0.5rem;
-    /* border-top removed for cleaner spacing below .site-frame */
     text-align: center;
     font-size: 0.75rem;
     color: var(--muted);
@@ -386,10 +480,8 @@ footer {
 footer a {
     display: inline-block;
     color: var(--muted);
-    text-decoration: none;
     margin: 0 4px;
     font-weight: 600;
-    transition: color 0.2s;
 }
 
 footer a:hover {
@@ -398,4 +490,102 @@ footer a:hover {
 
 footer p {
     text-align: center;
+}
+
+/* ==========================================================================
+   9. Mobile Responsiveness (< 600px)
+   ========================================================================== */
+@media (max-width: 600px) {
+    body {
+        padding: 16px 0.75rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.4rem 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .nav-dot:nth-of-type(3) {
+        flex-basis: 100%;
+        height: 0;
+        overflow: hidden;
+    }
+
+    .site-frame {
+        padding: 1.25rem 1.1rem;
+        margin: 1rem 0;
+    }
+
+    .fc {
+        width: 24px;
+        height: 24px;
+    }
+
+    .page-quote {
+        font-size: 1.35rem;
+        line-height: 1.15;
+    }
+
+    .divider {
+        margin: 1.25rem 0;
+    }
+
+    .divider svg {
+        width: 180px;
+    }
+
+    .entry-header {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 0.75rem;
+    }
+
+    .entry-header-left {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .entry-header-right {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .entry-header-title {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        font-size: 1.25rem;
+    }
+
+    .card {
+        flex-wrap: wrap;
+        gap: 4px 12px;
+    }
+
+    .card .title {
+        flex: 1 1 auto;
+    }
+
+    .card .date {
+        margin-left: auto;
+    }
+
+    .card .desc {
+        flex: 1 1 100%;
+        order: 3;
+    }
+
+    p {
+        text-align: left;
+    }
+
+    .post-nav {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .post-nav-next {
+        text-align: left;
+        margin-left: 0;
+    }
 }

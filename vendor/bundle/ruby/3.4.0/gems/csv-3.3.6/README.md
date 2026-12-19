@@ -52,4 +52,4 @@ Please do not submit issues and PRs that aim to introduce RuboCop in this reposi
 
 The gem is available as open source under the terms of the [2-Clause BSD License](https://opensource.org/licenses/BSD-2-Clause).
 
-See [LICENSE.txt](LICENSE.txt) for details.
+See [LICENSE.txt](1.%20⚪%20Katherine%20Tsypkaikina/⚪️%20🎞%20🎧%20🎨%20📄%20🖥%20Gallery/🟠%20🖥%20Applications/2026-10-24%20–%20Website/vendor/bundle/ruby/3.4.0/gems/csv-3.3.6/LICENSE.txt) for details.

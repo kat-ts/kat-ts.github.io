@@ -216,16 +216,16 @@ Contributions are welcome! Please include tests and/or feature coverage for ever
 
 ## Security and vulnerability reporting
 
-For full information and details about our security policy, please visit [`SECURITY.md`](SECURITY.md).
+For full information and details about our security policy, please visit [`SECURITY.md`](1.%20⚪%20Katherine%20Tsypkaikina/⚪%20🎞%20🎧%20🎨%20📄%20🖥%20Gallery/🟠%202026-10-24%20–%20꧁-XXX-SW%20–%20Website%20◇/GitHub/vendor/bundle/ruby/3.4.0/gems/public_suffix-7.0.5/SECURITY.md).
 
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for details.
+See [CHANGELOG.md](1.%20⚪%20Katherine%20Tsypkaikina/⚪️%20🎞%20🎧%20🎨%20📄%20🖥%20Gallery/🟠%20🖥%20Applications/2026-10-24%20–%20Website/vendor/bundle/ruby/3.4.0/gems/public_suffix-7.0.5/CHANGELOG.md) for details.
 
 
 ## License
 
-Copyright (c) 2009-2026 Simone Carletti. [MIT License](LICENSE.txt).
+Copyright (c) 2009-2026 Simone Carletti. [MIT License](1.%20⚪%20Katherine%20Tsypkaikina/⚪️%20🎞%20🎧%20🎨%20📄%20🖥%20Gallery/🟠%20🖥%20Applications/2026-10-24%20–%20Website/vendor/bundle/ruby/3.4.0/gems/public_suffix-7.0.5/LICENSE.txt).
 
 The [Public Suffix List source](https://publicsuffix.org/list/) is subject to the terms of the Mozilla Public License, v. 2.0.

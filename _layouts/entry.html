@@ -1,8 +1,31 @@
 ---
 layout: default
 ---
-<h1>{{ entry.title }}</h1>
-{% if entry.tags %}
-    {% for tag in entry.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
-{% endif %}
-{{ content }}
+<article class="entry">
+  <header class="entry-header">
+    <div class="entry-header-left">
+      {% if page.web-section == "professional" %}
+        <a href="/professional/">&larr; Professional</a>
+      {% else %}
+        <a href="/personal/">&larr; Personal</a>
+      {% endif %}
+    </div>
+    <h1 class="entry-header-title">{{ page.title }}</h1>
+    <div class="entry-header-right">
+      {% if page.date %}
+        <span class="entry-date">{{ page.date | date: "%d %b %Y" }}</span>
+      {% endif %}
+      {% if page.tags %}
+        {% for tag in page.tags %}
+          <span class="tag">{{ tag }}</span>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </header>
+
+  {% include divider.html %}
+
+  {{ content }}
+</article>
+
+{% include divider.html %}
