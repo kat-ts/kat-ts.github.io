@@ -1,6 +1,6 @@
 ---
 title: Home cluster
-date: 2026-12-09
+date: 2026-12-19
 description: Adventures in server config.
 ---
 Got tired of clouds. Needed a centralised place to store my 5 TB worth of files and run local models.
