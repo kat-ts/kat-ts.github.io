@@ -3,6 +3,19 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        {% assign meta_title = page.title | default: site.title %}
+        {% assign meta_desc = page.description | default: page.quote | default: site.description %}
+        {% assign meta_image = page.image | default: "/assets/images/system/og-card.png" | absolute_url %}
+
+        <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}" />
+        <meta property="og:site_name" content="{{ site.title }}" />
+        <meta property="og:title" content="{{ meta_title }}" />
+        <meta property="og:description" content="{{ meta_desc }}" />
+        <meta property="og:url" content="{{ page.url | absolute_url }}" />
+        <meta property="og:image" content="{{ meta_image }}" />
+        <meta name="twitter:card" content="summary_large_image" />
+
         <title>
             {% if page.title %}{{ page.title }} – {{ site.title }}{% else %}{{
             site.title }}{% endif %}
