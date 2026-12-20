@@ -3,7 +3,7 @@ title: Paradise (What About Us?)
 date: 2021-07-10
 web-section: personal
 web-tags: recording
-description: Cover of Within Temptation ft. Tarja, with Elena Minina.
+description: Cover of Within Temptation ft. Tarja, with Elena Minina
 ---
 Recorded as a part of the crowdfunding campaign for [Gioconda](https://gioconda.band)'s debut album at [Alexander Melnikov](https://vk.ru/studio05)'s studio at Gradsky Hall.
 

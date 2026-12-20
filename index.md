@@ -1,7 +1,6 @@
 ---
 title: Home
 layout: default
-quote: Would you like the rest of the story?
 ---
 {% include divider.html %}
 

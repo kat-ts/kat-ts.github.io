@@ -1,23 +1,59 @@
 <div class="divider" aria-hidden="true">
-  <svg viewBox="0 0 600 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 300,11 L 304,20 L 300,29 L 296,20 Z" />
-    <path d="M 296,17 C 294,11 290,11 291,15 C 292,18 296,18 300,18" />
-    <path d="M 304,17 C 306,11 310,11 309,15 C 308,18 304,18 300,18" />
-    <path d="M 296,23 C 294,29 290,29 291,25 C 292,22 296,22 300,22" />
-    <path d="M 304,23 C 306,29 310,29 309,25 C 308,22 304,22 300,22" />
-    <line x1="291" y1="18" x2="280" y2="18" />
-    <line x1="291" y1="22" x2="280" y2="22" />
-    <path d="M 280,18 C 279,11 275,9 275,13 C 275,16 271,16 268,20 C 271,24 275,24 275,27 C 275,31 279,29 280,22" />
-    <line x1="268" y1="20" x2="241" y2="20" />
-    <circle cx="238" cy="20" r="3" />
-    <line x1="235" y1="20" x2="20" y2="20" />
-    <g transform="translate(600, 0) scale(-1, 1)">
-      <line x1="291" y1="18" x2="280" y2="18" />
-      <line x1="291" y1="22" x2="280" y2="22" />
-      <path d="M 280,18 C 279,11 275,9 275,13 C 275,16 271,16 268,20 C 271,24 275,24 275,27 C 275,31 279,29 280,22" />
-      <line x1="268" y1="20" x2="241" y2="20" />
-      <circle cx="238" cy="20" r="3" />
-      <line x1="235" y1="20" x2="20" y2="20" />
+  <svg viewBox="0 0 400 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <linearGradient id="rule-fade-l" x1="16" y1="0" x2="122" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="currentColor" stop-opacity="0"/>
+        <stop offset="35%" stop-color="currentColor" stop-opacity="0.75"/>
+        <stop offset="100%" stop-color="currentColor" stop-opacity="0.85"/>
+      </linearGradient>
+      <linearGradient id="rule-fade-r" x1="384" y1="0" x2="278" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="currentColor" stop-opacity="0"/>
+        <stop offset="35%" stop-color="currentColor" stop-opacity="0.75"/>
+        <stop offset="100%" stop-color="currentColor" stop-opacity="0.85"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Tapered Left & Right Horizontal Rules -->
+    <line x1="16" y1="16" x2="122" y2="16" stroke="url(#rule-fade-l)" stroke-width="1.35"/>
+    <line x1="278" y1="16" x2="384" y2="16" stroke="url(#rule-fade-r)" stroke-width="1.35"/>
+
+    <!-- Central Eight-Petal Rosette Blossom -->
+    <g transform="translate(200, 16)">
+      <!-- Diagonal Petals -->
+      <path d="M-2.2 -2.2 L-6.2 -6.2 C-4.8 -7.4 -2.8 -6.2 -2.2 -2.2 Z" fill="currentColor" fill-opacity="0.65" stroke-width="0.9"/>
+      <path d="M2.2 -2.2 L6.2 -6.2 C7.4 -4.8 6.2 -2.8 2.2 -2.2 Z" fill="currentColor" fill-opacity="0.65" stroke-width="0.9"/>
+      <path d="M2.2 2.2 L6.2 6.2 C4.8 7.4 2.8 6.2 2.2 2.2 Z" fill="currentColor" fill-opacity="0.65" stroke-width="0.9"/>
+      <path d="M-2.2 2.2 L-6.2 6.2 C-7.4 4.8 -6.2 2.8 -2.2 2.2 Z" fill="currentColor" fill-opacity="0.65" stroke-width="0.9"/>
+      <!-- Cardinal Petals -->
+      <path d="M0 -3 C-2.6 -6.5 -2.2 -9.8 0 -10.5 C2.2 -9.8 2.6 -6.5 0 -3 Z" fill="currentColor" fill-opacity="0.8" stroke-width="0.95"/>
+      <path d="M0 3 C-2.6 6.5 -2.2 9.8 0 10.5 C2.2 9.8 2.6 6.5 0 3 Z" fill="currentColor" fill-opacity="0.8" stroke-width="0.95"/>
+      <path d="M-3 0 C-6.5 -2.6 -9.8 -2.2 -10.5 0 C-9.8 2.2 -6.5 2.6 -3 0 Z" fill="currentColor" fill-opacity="0.8" stroke-width="0.95"/>
+      <path d="M3 0 C6.5 -2.6 9.8 -2.2 10.5 0 C9.8 2.2 6.5 2.6 3 0 Z" fill="currentColor" fill-opacity="0.8" stroke-width="0.95"/>
+      <!-- Open Blossom Centre -->
+      <circle cx="0" cy="0" r="2.6" fill="var(--paper)" stroke-width="1"/>
+      <circle cx="0" cy="0" r="0.8" fill="currentColor" stroke="none"/>
     </g>
+
+    <!-- Left Botanical Vine, Open Leaves & Berry -->
+    <path d="M189 16 C176 16 164 13.5 151 16.5 C141 18.8 133 17.5 129 13" stroke-width="1.25"/>
+    <!-- Upper Inner Leaf -->
+    <path d="M183 15.5 C177 10.5 168 8 162 8.5 C165.5 13 174 15.5 183 15.5 Z" fill="currentColor" fill-opacity="0.22" stroke-width="1.15"/>
+    <!-- Lower Inner Leaf -->
+    <path d="M174 15.5 C169 20.5 161 24 155 24.5 C158 19.5 166 16.5 174 15.5 Z" fill="currentColor" fill-opacity="0.22" stroke-width="1.15"/>
+    <!-- Upper Loop Berry -->
+    <path d="M156 15.5 C154 12.5 151.5 10.5 149.5 11.5 C147.8 12.4 148.5 14.8 151 15.6" fill="currentColor" fill-opacity="0.18" stroke-width="1.1"/>
+    <!-- Outer Tip Leaf -->
+    <path d="M143 17.8 C137 17.8 131.5 15.5 129 12.5 C133.5 13.2 138.8 15.2 143 17.8 Z" fill="currentColor" fill-opacity="0.22" stroke-width="1.15"/>
+
+    <!-- Right Botanical Vine, Open Leaves & Berry (Mirrored) -->
+    <path d="M211 16 C224 16 236 13.5 249 16.5 C259 18.8 267 17.5 271 13" stroke-width="1.25"/>
+    <!-- Upper Inner Leaf -->
+    <path d="M217 15.5 C223 10.5 232 8 238 8.5 C234.5 13 226 15.5 217 15.5 Z" fill="currentColor" fill-opacity="0.22" stroke-width="1.15"/>
+    <!-- Lower Inner Leaf -->
+    <path d="M226 15.5 C231 20.5 239 24 245 24.5 C242 19.5 234 16.5 226 15.5 Z" fill="currentColor" fill-opacity="0.22" stroke-width="1.15"/>
+    <!-- Upper Loop Berry -->
+    <path d="M244 15.5 C246 12.5 248.5 10.5 250.5 11.5 C252.2 12.4 251.5 14.8 249 15.6" fill="currentColor" fill-opacity="0.18" stroke-width="1.1"/>
+    <!-- Outer Tip Leaf -->
+    <path d="M257 17.8 C263 17.8 268.5 15.5 271 12.5 C266.5 13.2 261.2 15.2 257 17.8 Z" fill="currentColor" fill-opacity="0.22" stroke-width="1.15"/>
   </svg>
 </div>

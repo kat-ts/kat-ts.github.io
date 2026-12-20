@@ -2,7 +2,7 @@
 title: Blog
 permalink: /blog/
 layout: default
-quote: Small, beautiful events are what life is all about.
+quote: Would you like the rest of the story?
 ---
 {% include divider.html %}
 

@@ -30,9 +30,18 @@
         <link rel="preload" href="/assets/fonts/NotoSerif-VariableFont_wdth,wght.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/assets/fonts/Allura-Regular.woff2" as="font" type="font/woff2" crossorigin>
 
+        <link rel="preload" href="/assets/fonts/crimson-pro-latin-ext-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/crimson-pro-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/crimson-pro-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/crimson-pro-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/cormorant-garamond-cyrillic-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/cormorant-garamond-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
         <link rel="stylesheet" href="/assets/css/main.css" />
     </head>
-    <body>
+    <body{% if page.url == "/" %} class="home"{% endif %}>
         <header>
             <a href="/" class="site-title">Katherine Tsypkaikina</a>
             <nav>
@@ -48,6 +57,7 @@
             </nav>
         </header>
         <div class="site-frame">
+            <span class="bookmark-ribbon" aria-hidden="true"></span>
             <span class="fc fc-tl" aria-hidden="true"></span>
             <span class="fc fc-tr" aria-hidden="true"></span>
             <span class="fc fc-bl" aria-hidden="true"></span>
@@ -55,7 +65,8 @@
             <main>
                 {% if page.quote %}
                 <blockquote class="page-quote">{{ page.quote }}</blockquote>
-                {% endif %} {{ content }}
+                {% endif %}
+                {{ content }}
             </main>
         </div>
         <footer>
@@ -129,26 +140,26 @@
         <!-- Render Mermaid diagrams -->
         <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
         <script>
-            mermaid.initialize({
-                startOnLoad: true,
-                theme: "base",
-                themeVariables: {
-                    primaryColor: "#3a1a1a",
-                    primaryTextColor: "#f5e6c8",
-                    primaryBorderColor: "#c9a84c",
-                    clusterTextColor: "#f5e6c8",
-                    clusterBorder: "#c9a84c",
-                    lineColor: "#8a7a5a",
-                    secondaryColor: "#2a1010",
-                    tertiaryColor: "#1a0808",
-                    fontSize: "14px",
-                    fontFamily: "Segoe UI, sans-serif",
-                },
-                flowchart: {
-                    nodeSpacing: 20,
-                    rankSpacing: 30,
-                },
-            });
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: "base",
+            themeVariables: {
+                primaryColor: "#e6dccb",
+                primaryTextColor: "#1f1916",
+                primaryBorderColor: "#8c6a2b",
+                clusterTextColor: "#631a20",
+                clusterBorder: "#8c6a2b",
+                lineColor: "#52473e",
+                secondaryColor: "#f2eadc",
+                tertiaryColor: "#e6dccb",
+                fontSize: "14px",
+                fontFamily: "Crimson Pro, Georgia, serif",
+            },
+            flowchart: {
+                nodeSpacing: 20,
+                rankSpacing: 30,
+            },
+        });
         </script>
     </body>
 </html>
