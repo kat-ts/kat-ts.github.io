@@ -27,17 +27,22 @@
             sizes="32x32"
         />
 
-        <link rel="preload" href="/assets/fonts/NotoSerif-VariableFont_wdth,wght.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="preload" href="/assets/fonts/Allura-Regular.woff2" as="font" type="font/woff2" crossorigin>
-
         <link rel="preload" href="/assets/fonts/crimson-pro-latin-ext-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/assets/fonts/crimson-pro-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/assets/fonts/crimson-pro-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/assets/fonts/crimson-pro-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
         <link rel="preload" href="/assets/fonts/cormorant-garamond-cyrillic-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/assets/fonts/cormorant-garamond-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+        <link rel="preload" href="/assets/fonts/courier-prime-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/courier-prime-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/courier-prime-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/courier-prime-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/courier-prime-latin-ext-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/courier-prime-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 
         <link rel="stylesheet" href="/assets/css/main.css" />
     </head>
@@ -142,24 +147,132 @@
         <script>
         mermaid.initialize({
             startOnLoad: true,
-            theme: "base",
+            theme: 'base',
             themeVariables: {
-                primaryColor: "#e6dccb",
-                primaryTextColor: "#1f1916",
-                primaryBorderColor: "#8c6a2b",
-                clusterTextColor: "#631a20",
-                clusterBorder: "#8c6a2b",
-                lineColor: "#52473e",
-                secondaryColor: "#f2eadc",
-                tertiaryColor: "#e6dccb",
-                fontSize: "14px",
-                fontFamily: "Crimson Pro, Georgia, serif",
-            },
-            flowchart: {
-                nodeSpacing: 20,
-                rankSpacing: 30,
-            },
-        });
+              fontFamily: '"Crimson Pro", Georgia, serif',
+              fontSize: '16px',
+              primaryColor: '#ece3d3',
+              primaryTextColor: '#241d18',
+              primaryBorderColor: '#785e32',
+              lineColor: '#5c261e',
+              secondaryColor: '#e2d6c2',
+              tertiaryColor: '#ded1bc',
+              clusterBkg: '#e7dcc8',
+              clusterBorder: '#785e32',
+              edgeLabelBackground: '#e2d6c2'
+            }
+          });
+        </script>
+
+        <script>
+        (() => {
+          const playIcon = '<svg viewBox="0 0 12 12" aria-hidden="true"><polygon points="2,1 11,6 2,11"/></svg>';
+          const pauseIcon = '<svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9"/><rect x="7" y="1.5" width="3" height="9"/></svg>';
+
+          function initPlayers() {
+            document.querySelectorAll('audio').forEach(audio => {
+              if (audio.dataset.folioInit) return;
+              audio.dataset.folioInit = '1';
+              audio.removeAttribute('controls');
+              audio.preload = 'metadata';
+
+              const wrap = document.createElement('div');
+              wrap.className = 'folio-player';
+              wrap.innerHTML = `
+                <button type="button" class="folio-play" data-state="play" aria-label="Play">${playIcon}</button>
+                <span class="folio-time">0:00 / 0:00</span>
+                <input type="range" class="folio-scrubber" value="0" min="0" max="100" step="0.1" aria-label="Seek">
+              `;
+              audio.parentNode.insertBefore(wrap, audio);
+
+              const btn = wrap.querySelector('.folio-play');
+              const time = wrap.querySelector('.folio-time');
+              const scrub = wrap.querySelector('.folio-scrubber');
+              const fmt = s => Number.isFinite(s) ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}` : '0:00';
+
+              let lastTime = 0;
+
+              const setPlayUI = () => {
+                btn.innerHTML = playIcon;
+                btn.dataset.state = 'play';
+                btn.setAttribute('aria-label', 'Play');
+              };
+
+              const setPauseUI = () => {
+                btn.innerHTML = pauseIcon;
+                btn.dataset.state = 'pause';
+                btn.setAttribute('aria-label', 'Pause');
+              };
+
+              const updateUI = () => {
+                const dur = audio.duration;
+                const cur = audio.currentTime;
+                if (!audio.paused && cur > 0) lastTime = cur;
+                if (Number.isFinite(dur) && dur > 0) {
+                  const displayTime = (audio.paused && cur === 0 && lastTime > 0) ? lastTime : cur;
+                  scrub.value = (displayTime / dur) * 100;
+                  time.textContent = `${fmt(displayTime)} / ${fmt(dur)}`;
+                }
+              };
+
+              if (audio.readyState >= 1) updateUI();
+              audio.addEventListener('loadedmetadata', updateUI);
+              audio.addEventListener('durationchange', updateUI);
+              audio.addEventListener('timeupdate', updateUI);
+
+              btn.addEventListener('click', async e => {
+                e.preventDefault();
+                e.stopPropagation();
+                try {
+                  if (audio.paused) {
+                    if (audio.readyState < 2 || audio.error) {
+                      const resumeAt = lastTime;
+                      audio.load();
+                      if (resumeAt > 0) {
+                        audio.addEventListener('loadedmetadata', () => {
+                          audio.currentTime = resumeAt;
+                        }, { once: true });
+                      }
+                    } else if (audio.currentTime === 0 && lastTime > 0) {
+                      audio.currentTime = lastTime;
+                    }
+                    await audio.play();
+                  } else {
+                    lastTime = audio.currentTime;
+                    audio.pause();
+                  }
+                } catch (err) {
+                  setPlayUI();
+                  console.error('Playback error:', err);
+                }
+              });
+
+              audio.addEventListener('play', setPauseUI);
+              audio.addEventListener('pause', setPlayUI);
+              audio.addEventListener('error', setPlayUI);
+              audio.addEventListener('ended', () => {
+                lastTime = 0;
+                setPlayUI();
+                scrub.value = 0;
+                updateUI();
+              });
+
+              scrub.addEventListener('input', () => {
+                if (Number.isFinite(audio.duration) && audio.duration > 0) {
+                  lastTime = (scrub.value / 100) * audio.duration;
+                  audio.currentTime = lastTime;
+                  updateUI();
+                }
+              });
+            });
+          }
+
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initPlayers);
+          } else {
+            initPlayers();
+          }
+        })();
         </script>
     </body>
 </html>

@@ -1,0 +1,729 @@
+.
+├── assets
+│   ├── css
+│   ├── fonts
+│   ├── images
+│   │   ├── blog
+│   │   ├── drafts
+│   │   └── system
+│   ├── pdfs
+│   └── recordings
+├── _entries
+├── _includes
+├── _layouts
+├── _posts
+├── _site
+│   ├── about
+│   ├── assets
+│   │   ├── css
+│   │   ├── fonts
+│   │   ├── images
+│   │   │   ├── drafts
+│   │   │   └── system
+│   │   ├── pdfs
+│   │   └── recordings
+│   ├── blog
+│   │   └── 2026
+│   │       └── 12
+│   │           └── 19
+│   │               └── home-cluster
+│   ├── entries
+│   │   └── paradise-what-about-us
+│   ├── personal
+│   ├── professional
+│   └── system
+├── _themes
+└── vendor
+    └── bundle
+        └── ruby
+            └── 3.4.0
+                ├── bin
+                ├── build_info
+                ├── cache
+                ├── doc
+                ├── extensions
+                │   └── x86_64-linux
+                │       └── 3.4.0
+                │           ├── bigdecimal-4.1.3
+                │           ├── erb-6.0.7
+                │           │   └── erb
+                │           ├── eventmachine-1.2.7
+                │           ├── google-protobuf-3.25.8
+                │           ├── http_parser.rb-0.8.1
+                │           └── json-2.21.2
+                │               └── json
+                │                   └── ext
+                ├── gems
+                │   ├── addressable-2.10.0
+                │   │   └── lib
+                │   │       └── addressable
+                │   │           └── idna
+                │   ├── addressable-2.9.0
+                │   │   └── lib
+                │   │       └── addressable
+                │   │           └── idna
+                │   ├── base64-0.3.0
+                │   │   ├── lib
+                │   │   └── sig
+                │   ├── bigdecimal-4.1.3
+                │   │   ├── ext
+                │   │   │   └── bigdecimal
+                │   │   │       └── missing
+                │   │   ├── lib
+                │   │   │   └── bigdecimal
+                │   │   │       └── math
+                │   │   ├── sample
+                │   │   └── sig
+                │   ├── bundler-4.0.23
+                │   │   ├── exe
+                │   │   └── lib
+                │   │       └── bundler
+                │   │           ├── cli
+                │   │           │   └── doctor
+                │   │           ├── compact_index_client
+                │   │           ├── fetcher
+                │   │           ├── installer
+                │   │           ├── man
+                │   │           ├── plugin
+                │   │           │   ├── api
+                │   │           │   └── installer
+                │   │           ├── resolver
+                │   │           ├── settings
+                │   │           ├── source
+                │   │           │   ├── git
+                │   │           │   ├── path
+                │   │           │   └── rubygems
+                │   │           ├── templates
+                │   │           │   └── newgem
+                │   │           │       ├── bin
+                │   │           │       ├── circleci
+                │   │           │       ├── exe
+                │   │           │       ├── ext
+                │   │           │       │   └── newgem
+                │   │           │       │       └── src
+                │   │           │       ├── github
+                │   │           │       │   └── workflows
+                │   │           │       ├── lib
+                │   │           │       │   └── newgem
+                │   │           │       ├── sig
+                │   │           │       ├── spec
+                │   │           │       └── test
+                │   │           │           ├── minitest
+                │   │           │           └── test-unit
+                │   │           ├── ui
+                │   │           └── vendor
+                │   │               ├── connection_pool
+                │   │               │   └── lib
+                │   │               │       └── connection_pool
+                │   │               ├── fileutils
+                │   │               │   └── lib
+                │   │               ├── net-http-persistent
+                │   │               │   └── lib
+                │   │               │       └── net
+                │   │               │           └── http
+                │   │               │               └── persistent
+                │   │               ├── pub_grub
+                │   │               │   └── lib
+                │   │               │       └── pub_grub
+                │   │               ├── securerandom
+                │   │               │   └── lib
+                │   │               ├── thor
+                │   │               │   └── lib
+                │   │               │       └── thor
+                │   │               │           ├── actions
+                │   │               │           ├── core_ext
+                │   │               │           ├── line_editor
+                │   │               │           ├── parser
+                │   │               │           └── shell
+                │   │               └── uri
+                │   │                   └── lib
+                │   │                       └── uri
+                │   ├── colorator-1.1.0
+                │   │   └── lib
+                │   │       └── colorator
+                │   ├── concurrent-ruby-1.3.8
+                │   │   ├── ext
+                │   │   │   └── concurrent-ruby
+                │   │   │       └── com
+                │   │   │           └── concurrent_ruby
+                │   │   │               └── ext
+                │   │   │                   ├── jsr166e
+                │   │   │                   │   └── nounsafe
+                │   │   │                   └── jsr166y
+                │   │   └── lib
+                │   │       └── concurrent-ruby
+                │   │           └── concurrent
+                │   │               ├── atomic
+                │   │               ├── atomic_reference
+                │   │               ├── collection
+                │   │               │   └── map
+                │   │               ├── concern
+                │   │               ├── executor
+                │   │               ├── synchronization
+                │   │               ├── thread_safe
+                │   │               │   └── util
+                │   │               └── utility
+                │   ├── csv-3.3.6
+                │   │   ├── doc
+                │   │   │   └── csv
+                │   │   │       ├── arguments
+                │   │   │       ├── options
+                │   │   │       │   ├── common
+                │   │   │       │   ├── generating
+                │   │   │       │   └── parsing
+                │   │   │       └── recipes
+                │   │   └── lib
+                │   │       └── csv
+                │   │           └── core_ext
+                │   ├── csv-3.3.7
+                │   │   ├── doc
+                │   │   │   └── csv
+                │   │   │       ├── arguments
+                │   │   │       ├── options
+                │   │   │       │   ├── common
+                │   │   │       │   ├── generating
+                │   │   │       │   └── parsing
+                │   │   │       └── recipes
+                │   │   └── lib
+                │   │       └── csv
+                │   │           └── core_ext
+                │   ├── em-websocket-0.5.3
+                │   │   ├── examples
+                │   │   ├── lib
+                │   │   │   └── em-websocket
+                │   │   └── spec
+                │   │       ├── integration
+                │   │       └── unit
+                │   ├── erb-6.0.7
+                │   │   ├── bin
+                │   │   ├── _doc
+                │   │   ├── ext
+                │   │   │   └── erb
+                │   │   │       └── escape
+                │   │   ├── lib
+                │   │   │   └── erb
+                │   │   └── libexec
+                │   ├── eventmachine-1.2.7
+                │   │   ├── docs
+                │   │   │   └── old
+                │   │   ├── examples
+                │   │   │   ├── guides
+                │   │   │   │   └── getting_started
+                │   │   │   └── old
+                │   │   ├── ext
+                │   │   │   └── fastfilereader
+                │   │   ├── java
+                │   │   │   └── src
+                │   │   │       └── com
+                │   │   │           └── rubyeventmachine
+                │   │   ├── lib
+                │   │   │   └── em
+                │   │   │       ├── deferrable
+                │   │   │       └── protocols
+                │   │   ├── rakelib
+                │   │   └── tests
+                │   ├── ffi-1.17.4-x86_64-linux-gnu
+                │   │   ├── lib
+                │   │   │   ├── 3.0
+                │   │   │   ├── 3.1
+                │   │   │   ├── 3.2
+                │   │   │   ├── 3.3
+                │   │   │   ├── 3.4
+                │   │   │   ├── 4.0
+                │   │   │   └── ffi
+                │   │   │       ├── platform
+                │   │   │       │   ├── aarch64-darwin
+                │   │   │       │   ├── aarch64-freebsd
+                │   │   │       │   ├── aarch64-freebsd12
+                │   │   │       │   ├── aarch64-linux
+                │   │   │       │   ├── aarch64-openbsd
+                │   │   │       │   ├── aarch64-windows
+                │   │   │       │   ├── arm-freebsd
+                │   │   │       │   ├── arm-freebsd12
+                │   │   │       │   ├── arm-linux
+                │   │   │       │   ├── hppa1.1-linux
+                │   │   │       │   ├── hppa2.0-linux
+                │   │   │       │   ├── i386-cygwin
+                │   │   │       │   ├── i386-darwin
+                │   │   │       │   ├── i386-freebsd
+                │   │   │       │   ├── i386-freebsd12
+                │   │   │       │   ├── i386-gnu
+                │   │   │       │   ├── i386-linux
+                │   │   │       │   ├── i386-netbsd
+                │   │   │       │   ├── i386-openbsd
+                │   │   │       │   ├── i386-solaris
+                │   │   │       │   ├── i386-windows
+                │   │   │       │   ├── ia64-linux
+                │   │   │       │   ├── loongarch64-linux
+                │   │   │       │   ├── mips64el-linux
+                │   │   │       │   ├── mips64-linux
+                │   │   │       │   ├── mipsel-linux
+                │   │   │       │   ├── mipsisa32r6el-linux
+                │   │   │       │   ├── mipsisa32r6-linux
+                │   │   │       │   ├── mipsisa64r6el-linux
+                │   │   │       │   ├── mipsisa64r6-linux
+                │   │   │       │   ├── mips-linux
+                │   │   │       │   ├── powerpc64le-linux
+                │   │   │       │   ├── powerpc64-linux
+                │   │   │       │   ├── powerpc-aix
+                │   │   │       │   ├── powerpc-darwin
+                │   │   │       │   ├── powerpc-linux
+                │   │   │       │   ├── powerpc-openbsd
+                │   │   │       │   ├── riscv64-linux
+                │   │   │       │   ├── s390-linux
+                │   │   │       │   ├── s390x-linux
+                │   │   │       │   ├── sparc-linux
+                │   │   │       │   ├── sparc-solaris
+                │   │   │       │   ├── sparcv9-linux
+                │   │   │       │   ├── sparcv9-openbsd
+                │   │   │       │   ├── sparcv9-solaris
+                │   │   │       │   ├── sw_64-linux
+                │   │   │       │   ├── x86_64-cygwin
+                │   │   │       │   ├── x86_64-darwin
+                │   │   │       │   ├── x86_64-dragonflybsd
+                │   │   │       │   ├── x86_64-freebsd
+                │   │   │       │   ├── x86_64-freebsd12
+                │   │   │       │   ├── x86_64-haiku
+                │   │   │       │   ├── x86_64-linux
+                │   │   │       │   ├── x86_64-msys
+                │   │   │       │   ├── x86_64-netbsd
+                │   │   │       │   ├── x86_64-openbsd
+                │   │   │       │   ├── x86_64-solaris
+                │   │   │       │   └── x86_64-windows
+                │   │   │       └── tools
+                │   │   ├── samples
+                │   │   └── sig
+                │   │       └── ffi
+                │   ├── forwardable-extended-2.6.0
+                │   │   └── lib
+                │   │       └── forwardable
+                │   │           └── extended
+                │   ├── google-protobuf-3.25.8
+                │   │   ├── ext
+                │   │   │   └── google
+                │   │   │       └── protobuf_c
+                │   │   │           └── third_party
+                │   │   │               └── utf8_range
+                │   │   └── lib
+                │   │       └── google
+                │   │           ├── protobuf
+                │   │           │   └── ffi
+                │   │           │       └── internal
+                │   │           └── tasks
+                │   ├── google-protobuf-4.36.2-x86_64-linux-gnu
+                │   │   ├── ext
+                │   │   │   └── google
+                │   │   │       └── protobuf_c
+                │   │   │           └── third_party
+                │   │   │               └── utf8_range
+                │   │   └── lib
+                │   │       └── google
+                │   │           ├── 3.2
+                │   │           ├── 3.3
+                │   │           ├── 3.4
+                │   │           ├── 4.0
+                │   │           ├── protobuf
+                │   │           │   ├── ffi
+                │   │           │   │   └── internal
+                │   │           │   └── internal
+                │   │           └── tasks
+                │   ├── http_parser.rb-0.8.1
+                │   │   ├── bench
+                │   │   ├── ext
+                │   │   │   └── ruby_http_parser
+                │   │   │       ├── org
+                │   │   │       │   └── ruby_http_parser
+                │   │   │       └── vendor
+                │   │   │           ├── http-parser
+                │   │   │           │   └── contrib
+                │   │   │           └── http-parser-java
+                │   │   │               ├── ext
+                │   │   │               ├── src
+                │   │   │               │   ├── impl
+                │   │   │               │   │   └── http_parser
+                │   │   │               │   │       └── lolevel
+                │   │   │               │   └── test
+                │   │   │               │       └── http_parser
+                │   │   │               │           └── lolevel
+                │   │   │               └── tools
+                │   │   ├── lib
+                │   │   │   └── http
+                │   │   └── tasks
+                │   ├── i18n-1.15.2
+                │   │   └── lib
+                │   │       └── i18n
+                │   │           ├── backend
+                │   │           ├── gettext
+                │   │           ├── interpolate
+                │   │           ├── locale
+                │   │           │   └── tag
+                │   │           └── tests
+                │   │               └── localization
+                │   ├── jekyll-4.4.1
+                │   │   ├── exe
+                │   │   ├── lib
+                │   │   │   ├── blank_template
+                │   │   │   │   ├── assets
+                │   │   │   │   │   └── css
+                │   │   │   │   ├── _layouts
+                │   │   │   │   └── _sass
+                │   │   │   ├── jekyll
+                │   │   │   │   ├── commands
+                │   │   │   │   │   └── serve
+                │   │   │   │   │       └── livereload_assets
+                │   │   │   │   ├── converters
+                │   │   │   │   │   └── markdown
+                │   │   │   │   ├── drops
+                │   │   │   │   ├── filters
+                │   │   │   │   ├── liquid_renderer
+                │   │   │   │   ├── readers
+                │   │   │   │   ├── tags
+                │   │   │   │   └── utils
+                │   │   │   ├── site_template
+                │   │   │   │   └── _posts
+                │   │   │   └── theme_template
+                │   │   │       ├── example
+                │   │   │       └── _layouts
+                │   │   └── rubocop
+                │   │       └── jekyll
+                │   ├── jekyll-feed-0.18.0
+                │   │   └── lib
+                │   │       └── jekyll-feed
+                │   ├── jekyll-redirect-from-0.17.0
+                │   │   └── lib
+                │   │       └── jekyll-redirect-from
+                │   ├── jekyll-sass-converter-3.0.0
+                │   │   └── lib
+                │   │       ├── jekyll
+                │   │       │   └── converters
+                │   │       └── jekyll-sass-converter
+                │   ├── jekyll-sass-converter-3.1.0
+                │   │   └── lib
+                │   │       ├── jekyll
+                │   │       │   └── converters
+                │   │       └── jekyll-sass-converter
+                │   ├── jekyll-seo-tag-2.9.1
+                │   │   ├── docs
+                │   │   │   └── _layouts
+                │   │   ├── lib
+                │   │   │   └── jekyll-seo-tag
+                │   │   └── script
+                │   ├── jekyll-sitemap-1.4.0
+                │   │   ├── lib
+                │   │   │   ├── jekyll
+                │   │   │   └── jekyll-sitemap
+                │   │   ├── script
+                │   │   └── spec
+                │   │       ├── fixtures
+                │   │       │   ├── feeds
+                │   │       │   ├── images
+                │   │       │   ├── jekyll-last-modified-at
+                │   │       │   ├── _layouts
+                │   │       │   ├── _my_collection
+                │   │       │   ├── _other_things
+                │   │       │   ├── _posts
+                │   │       │   ├── some-subfolder
+                │   │       │   └── static_files
+                │   │       └── robot-fixtures
+                │   │           ├── page-at-root
+                │   │           ├── permalinked-page-in-subdir
+                │   │           │   └── assets
+                │   │           ├── static-at-source-root
+                │   │           └── static-in-subdir
+                │   │               └── assets
+                │   ├── jekyll-watch-2.2.1
+                │   │   └── lib
+                │   │       ├── jekyll
+                │   │       │   └── commands
+                │   │       └── jekyll-watch
+                │   ├── json-2.21.2
+                │   │   ├── ext
+                │   │   │   └── json
+                │   │   │       └── ext
+                │   │   │           ├── fbuffer
+                │   │   │           ├── generator
+                │   │   │           ├── parser
+                │   │   │           ├── simd
+                │   │   │           └── vendor
+                │   │   └── lib
+                │   │       └── json
+                │   │           ├── add
+                │   │           ├── ext
+                │   │           │   └── generator
+                │   │           └── truffle_ruby
+                │   ├── kramdown-2.5.2
+                │   │   ├── bin
+                │   │   ├── data
+                │   │   │   └── kramdown
+                │   │   ├── lib
+                │   │   │   └── kramdown
+                │   │   │       ├── converter
+                │   │   │       │   ├── math_engine
+                │   │   │       │   └── syntax_highlighter
+                │   │   │       ├── parser
+                │   │   │       │   └── kramdown
+                │   │   │       └── utils
+                │   │   ├── man
+                │   │   │   └── man1
+                │   │   └── test
+                │   │       └── testcases
+                │   │           ├── block
+                │   │           │   ├── 01_blank_line
+                │   │           │   ├── 02_eob
+                │   │           │   ├── 03_paragraph
+                │   │           │   ├── 04_header
+                │   │           │   ├── 05_blockquote
+                │   │           │   ├── 06_codeblock
+                │   │           │   │   └── rouge
+                │   │           │   ├── 07_horizontal_rule
+                │   │           │   ├── 08_list
+                │   │           │   ├── 09_html
+                │   │           │   │   ├── content_model
+                │   │           │   │   └── html_to_native
+                │   │           │   ├── 10_ald
+                │   │           │   ├── 11_ial
+                │   │           │   ├── 12_extension
+                │   │           │   ├── 13_definition_list
+                │   │           │   ├── 14_table
+                │   │           │   ├── 15_math
+                │   │           │   └── 16_toc
+                │   │           ├── man
+                │   │           └── span
+                │   │               ├── 01_link
+                │   │               ├── 02_emphasis
+                │   │               ├── 03_codespan
+                │   │               │   └── rouge
+                │   │               ├── 04_footnote
+                │   │               ├── 05_html
+                │   │               ├── abbreviations
+                │   │               ├── autolinks
+                │   │               ├── escaped_chars
+                │   │               ├── extension
+                │   │               ├── ial
+                │   │               ├── line_breaks
+                │   │               ├── math
+                │   │               └── text_substitutions
+                │   ├── kramdown-2.6.1
+                │   │   ├── bin
+                │   │   ├── data
+                │   │   │   └── kramdown
+                │   │   ├── lib
+                │   │   │   └── kramdown
+                │   │   │       ├── converter
+                │   │   │       │   ├── math_engine
+                │   │   │       │   └── syntax_highlighter
+                │   │   │       ├── parser
+                │   │   │       │   └── kramdown
+                │   │   │       └── utils
+                │   │   ├── man
+                │   │   │   └── man1
+                │   │   └── test
+                │   │       └── testcases
+                │   │           ├── block
+                │   │           │   ├── 01_blank_line
+                │   │           │   ├── 02_eob
+                │   │           │   ├── 03_paragraph
+                │   │           │   ├── 04_header
+                │   │           │   ├── 05_blockquote
+                │   │           │   ├── 06_codeblock
+                │   │           │   │   └── rouge
+                │   │           │   ├── 07_horizontal_rule
+                │   │           │   ├── 08_list
+                │   │           │   ├── 09_html
+                │   │           │   │   ├── content_model
+                │   │           │   │   └── html_to_native
+                │   │           │   ├── 10_ald
+                │   │           │   ├── 11_ial
+                │   │           │   ├── 12_extension
+                │   │           │   ├── 13_definition_list
+                │   │           │   ├── 14_table
+                │   │           │   ├── 15_math
+                │   │           │   └── 16_toc
+                │   │           ├── man
+                │   │           └── span
+                │   │               ├── 01_link
+                │   │               ├── 02_emphasis
+                │   │               ├── 03_codespan
+                │   │               │   └── rouge
+                │   │               ├── 04_footnote
+                │   │               ├── 05_html
+                │   │               ├── abbreviations
+                │   │               ├── autolinks
+                │   │               ├── escaped_chars
+                │   │               ├── extension
+                │   │               ├── ial
+                │   │               ├── line_breaks
+                │   │               ├── math
+                │   │               └── text_substitutions
+                │   ├── kramdown-parser-gfm-1.1.0
+                │   │   ├── lib
+                │   │   │   └── kramdown
+                │   │   │       └── parser
+                │   │   │           └── gfm
+                │   │   └── test
+                │   │       └── testcases
+                │   ├── liquid-4.0.4
+                │   │   ├── lib
+                │   │   │   └── liquid
+                │   │   │       ├── locales
+                │   │   │       ├── profiler
+                │   │   │       └── tags
+                │   │   └── test
+                │   │       ├── fixtures
+                │   │       ├── integration
+                │   │       │   └── tags
+                │   │       └── unit
+                │   │           └── tags
+                │   ├── listen-3.10.1
+                │   │   ├── bin
+                │   │   └── lib
+                │   │       └── listen
+                │   │           ├── adapter
+                │   │           ├── event
+                │   │           ├── listener
+                │   │           ├── record
+                │   │           └── silencer
+                │   ├── logger-1.7.0
+                │   │   └── lib
+                │   │       └── logger
+                │   ├── mercenary-0.4.0
+                │   │   ├── examples
+                │   │   ├── lib
+                │   │   │   └── mercenary
+                │   │   ├── script
+                │   │   └── spec
+                │   ├── minima-2.5.2
+                │   │   ├── assets
+                │   │   ├── _includes
+                │   │   ├── _layouts
+                │   │   └── _sass
+                │   │       └── minima
+                │   ├── pathutil-0.16.2
+                │   │   └── lib
+                │   │       └── pathutil
+                │   ├── public_suffix-7.0.5
+                │   │   ├── data
+                │   │   └── lib
+                │   │       └── public_suffix
+                │   ├── public_suffix-7.1.0
+                │   │   ├── data
+                │   │   └── lib
+                │   │       └── public_suffix
+                │   ├── rake-13.4.2
+                │   │   ├── doc
+                │   │   │   └── example
+                │   │   ├── exe
+                │   │   └── lib
+                │   │       └── rake
+                │   │           ├── ext
+                │   │           └── loaders
+                │   ├── rb-fsevent-0.11.2
+                │   │   ├── bin
+                │   │   ├── ext
+                │   │   │   └── fsevent_watch
+                │   │   └── lib
+                │   │       └── rb-fsevent
+                │   ├── rb-inotify-0.11.1
+                │   │   ├── lib
+                │   │   │   └── rb-inotify
+                │   │   │       └── native
+                │   │   └── spec
+                │   ├── rexml-3.4.4
+                │   │   ├── doc
+                │   │   │   └── rexml
+                │   │   │       └── tasks
+                │   │   │           ├── rdoc
+                │   │   │           └── tocs
+                │   │   └── lib
+                │   │       └── rexml
+                │   │           ├── dtd
+                │   │           ├── formatters
+                │   │           ├── light
+                │   │           ├── parsers
+                │   │           └── validation
+                │   ├── rouge-4.7.0
+                │   │   ├── bin
+                │   │   └── lib
+                │   │       └── rouge
+                │   │           ├── demos
+                │   │           ├── formatters
+                │   │           ├── guessers
+                │   │           ├── lexers
+                │   │           │   ├── apache
+                │   │           │   ├── gherkin
+                │   │           │   ├── isbl
+                │   │           │   ├── lasso
+                │   │           │   ├── llvm
+                │   │           │   ├── lua
+                │   │           │   ├── mathematica
+                │   │           │   ├── matlab
+                │   │           │   ├── objective_c
+                │   │           │   ├── ocaml
+                │   │           │   ├── php
+                │   │           │   ├── sass
+                │   │           │   ├── sqf
+                │   │           │   ├── typescript
+                │   │           │   └── viml
+                │   │           ├── plugins
+                │   │           └── themes
+                │   ├── safe_yaml-1.0.5
+                │   │   ├── bin
+                │   │   ├── lib
+                │   │   │   └── safe_yaml
+                │   │   │       ├── parse
+                │   │   │       └── transform
+                │   │   └── spec
+                │   │       ├── support
+                │   │       └── transform
+                │   ├── sass-embedded-1.108.2-x86_64-linux-gnu
+                │   │   ├── exe
+                │   │   └── lib
+                │   │       └── sass
+                │   │           ├── calculation_value
+                │   │           ├── compiler
+                │   │           │   └── session
+                │   │           ├── dart-sass
+                │   │           │   └── src
+                │   │           ├── embedded
+                │   │           ├── logger
+                │   │           └── value
+                │   │               ├── color
+                │   │               │   ├── gamut_map_method
+                │   │               │   └── space
+                │   │               └── number
+                │   ├── sass-embedded-1.70.0-x86_64-linux-gnu
+                │   │   ├── exe
+                │   │   ├── ext
+                │   │   │   └── sass
+                │   │   │       └── dart-sass
+                │   │   │           └── src
+                │   │   └── lib
+                │   │       └── sass
+                │   │           ├── calculation_value
+                │   │           ├── compiler
+                │   │           │   └── host
+                │   │           ├── embedded
+                │   │           ├── logger
+                │   │           └── value
+                │   │               └── number
+                │   ├── terminal-table-3.0.2
+                │   │   ├── examples
+                │   │   └── lib
+                │   │       └── terminal-table
+                │   ├── unicode-display_width-2.6.0
+                │   │   ├── data
+                │   │   └── lib
+                │   │       └── unicode
+                │   │           └── display_width
+                │   └── webrick-1.9.2
+                │       ├── lib
+                │       │   └── webrick
+                │       │       ├── httpauth
+                │       │       └── httpservlet
+                │       └── sig
+                │           ├── httpauth
+                │           └── httpservlet
+                ├── plugins
+                └── specifications
+
+727 directories

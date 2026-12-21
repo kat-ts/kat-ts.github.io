@@ -8,7 +8,7 @@ quote: Systems tend to expand to fill the known universe.
 
 How I run things. This is a living document – it gets updated when something changes. It's not a system to adopt wholesale. It's a framework: a set of building blocks and the rules for combining them. If you find it useful, take the principles and build your own implementation. If you just want to know what I use, skip to [Implementation](#implementation).
 
-## The idea
+# The idea
 
 Strip complexity down to the simplest practical building blocks, then build a unified framework over them.
 
@@ -39,9 +39,9 @@ Strip complexity down to the simplest practical building blocks, then build a un
 > 
 > – *Granny Weatherwax, Carpe Jugulum*
 
-## Core model
+# Core model
 
-### Objects
+## Objects
 
 An **object** is anything that has a state. A document, a database, a website, a body, a project, an organisation. The distinction doesn't matter. What matters:
 
@@ -50,7 +50,7 @@ An **object** is anything that has a state. A document, a database, a website, a
 
 The gap between the two is what drives action of a **subject** that has the ability to affect the object.
 
-### Lifecycle
+## Lifecycle
 
 Every object moves through stages:
 
@@ -64,7 +64,7 @@ Every object moves through stages:
 
 The boundary between ◇ and ○ is the **primary desired state** – the point at which the object is "done enough" to stop being a project and start being a thing that needs upkeep.
 
-### Routines
+## Routines
 
 A **routine** is a recurring task tied to an object. Two kinds:
 
@@ -73,24 +73,24 @@ A **routine** is a recurring task tied to an object. Two kinds:
 
 Routines have periodicity. They repeat. They are not one-off.
 
-### Projects
+## Projects
 
 A **project** is a bounded piece of work with a start and an end. It produces a result: a new object (◇), a changed state (△) or a removal (▽).
 
-### Processes
+## Processes
 
 - **Managed** – a process with conscious, intentional participation. Has a status (`Open`, `In progress`, `Paused`, `Done`, `Cancelled`).
 - **Unmanaged** – entropy. The object's state changes with time without anyone doing anything.
 
 All managed processes are partially unmanaged. The unconscious component is always there. The system accounts for this by making maintenance routines explicit rather than assuming the object will hold its state on its own.
 
-### Dashboards
+## Dashboards
 
 A **dashboard** displays an object's state (actual vs. desired) and recommends actions to close the gap. One per object, or one per area covering multiple objects. Not mandatory. Useful when the number of object states exceeds what you can hold in your head.
 
-## Taxonomy
+# Taxonomy
 
-### Areas
+## Areas
 
 Life is divided into a small number of colour-coded **areas**. Every object belongs to one. The structure is the same regardless of software / other tools used for implementation.
 
@@ -107,7 +107,7 @@ Life is divided into a small number of colour-coded **areas**. Every object belo
 
 Areas define **scope**: what a subject can perceive and influence. They also encode **controllability** – how many steps separate a subject with a consciousness from affecting the thing. Body is one step. Environment is two. Culture is three. Exchange system adopted by culture is four.
 
-### Asset types
+## Asset types
 
 Assets (things you own or control) split along two axes:
 
@@ -118,7 +118,7 @@ Assets (things you own or control) split along two axes:
 
 Liquid assets are fungible within an exchange system. Illiquid assets are not. The distinction matters for planning.
 
-### Object collections
+## Object collections
 
 Object top-level collection within the system is defined by its desired state and intended audience:
 
@@ -130,9 +130,9 @@ Object top-level collection within the system is defined by its desired state an
 
 A gallery is a library with an audience. The audience changes the desired state: it's no longer "I can find it" but "they can find it and it works for them."
 
-## Implementation
+# Implementation
 
-### Data formats
+## Data formats
 
 | Type            | Format                 | Why                                                           |
 | --------------- | ---------------------- | ------------------------------------------------------------- |
@@ -144,7 +144,7 @@ A gallery is a library with an audience. The audience changes the desired state:
 
 If it's pure data, it goes in the database. If it's media or freeform text, it's a file on the file system.
 
-### Architecture
+## Architecture
 
 <pre class="mermaid">
 flowchart LR
@@ -169,9 +169,9 @@ flowchart LR
 - **Sync** is file-level. No proprietary sync engine. If Syncthing dies, the files are still there.
 - **Backups** follow 3-2-1: three copies, two media types, one off-site.
 
-### Tools
+## Tools
 
-#### Laptop (macOS)
+### Laptop (macOS)
 
 | Tool                     | Role                                    | Why this one                                                                   |
 | ------------------------ | --------------------------------------- | ------------------------------------------------------------------------------ |
@@ -181,7 +181,7 @@ flowchart LR
 | rclone                   | Duplicate detection, cloud backup       | One tool for all cloud providers.                                              |
 | PiGallery2               | Image gallery with metadata search      | Self-hosted, queries EXIF directly.                                            |
 
-#### Phone (Android)
+### Phone (Android)
 
 | Tool | Role |
 |---|---|
@@ -190,7 +190,7 @@ flowchart LR
 | Termux | Terminal. Runs Python scripts on-device. |
 | FastPhotoTagger | Photo metadata editing. |
 
-### Naming convention
+## Naming convention
 
 Objects, routines, and projects follow a prefix system:
 {area} {object-type} {name} – {lifecycle-stage} {label}
@@ -205,13 +205,13 @@ Example: `🔵 ○ Liquid Assets – ↻ Tax Return – ⦿ 2026`
 
 The convention is consistent across all tools. If you see the prefix, you know the area, the type, and the stage without opening the note.
 
-## What this isn't
+# What this isn't
 
 - Not (just) a productivity system. It's a data-management and object-tracking system that happens to include tasks and notes.
 - Not a template. The areas, the tools, the scripts – all specific to one person's life. The principles transfer. The implementation doesn't.
 - Not finished. It's a first version. Things will be added, removed and renamed. The open questions are listed below and will be resolved as they resolve.
 
-## Adapting this
+# Adapting this
 
 If you're building something similar:
 
@@ -224,7 +224,7 @@ If you're building something similar:
 
 The software will change. The structure shouldn't need to.
 
-## Open questions
+# Open questions
 
 These are unresolved. They're listed here so they're visible, not buried.
 
@@ -235,7 +235,7 @@ These are unresolved. They're listed here so they're visible, not buried.
 - Negative assets. Things that cost you without providing value. Do they get tracked? At what threshold?
 - The theory layer (subject, environment, will vectors, consciousness). Early. Not written up. Will be, when it stabilises.
 
-## References
+# References
 
 The section doesn't cover everything I want to mention and will be updated as the document grows.
 
@@ -245,4 +245,6 @@ The section doesn't cover everything I want to mention and will be updated as th
 
 {% include divider.html %}
 
-*Consolidated by Brave AI from personal working notes. Ideas and structure are mine; wording and formatting are a collaboration. The notes were written and rewritten over several months; this is the first version written for an audience rather than for myself.*
+*Consolidated by Brave AI from personal working notes.*
+
+*This is very much a draft and a tip of the iceberg.*
